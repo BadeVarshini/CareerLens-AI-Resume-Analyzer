@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & tooling
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & environment variables (never commit API keys or secrets)
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Private resumes & user uploads (keep synthetic demo PDFs in sample_files/)
+private_resumes/
+uploads/
+*.pdf
+!sample_files/aarav_sharma_ml_engineer.pdf
+!sample_files/priya_nair_fullstack_dev.pdf
+!sample_files/rohan_mehta_data_analyst.pdf
+
+# Logs, temporary files & generated exports
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*_extracted.txt
+careerlens_*.csv
+careerlens_*.md
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
